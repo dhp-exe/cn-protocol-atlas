@@ -56,6 +56,7 @@ export function Ch05ControlPlane({ onZoom }: Ch05Props) {
         <div className="ch-head-left">
           <span className="ch-num">05</span>
           <h2 id="h-ch05">Network Layer — Control Plane</h2>
+          <span className="layer-depth-pill">L3 · Routing &amp; SDN (ms)</span>
         </div>
         <span className="ch-index">Dijkstra (LS) · Bellman-Ford (DV) · OSPF · BGP · SDN · ICMP · SNMP vs NETCONF</span>
       </div>

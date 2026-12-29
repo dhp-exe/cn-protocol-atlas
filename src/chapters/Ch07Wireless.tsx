@@ -17,6 +17,7 @@ export function Ch07Wireless({ onZoom }: Ch07Props) {
         <div className="ch-head-left">
           <span className="ch-num">07</span>
           <h2 id="h-ch07">Wireless &amp; Mobile Networks</h2>
+          <span className="layer-depth-pill">L1–2 · RF &amp; Cellular</span>
         </div>
         <span className="ch-index">SNR/BER · Hidden Terminal · 802.11 CSMA/CA · 4G/5G EPC · Indirect vs Direct Mobility · TCP Impact</span>
       </div>

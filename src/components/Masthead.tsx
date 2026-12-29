@@ -34,14 +34,14 @@ export function Masthead({
   return (
     <header className="masthead">
       <nav className="rail" aria-label="Chapter navigation">
-        <a href="#ch02"><span className="num">02</span> Application</a>
-        <a href="#ch03"><span className="num">03</span> Transport</a>
-        <a href="#ch04"><span className="num">04</span> Data Plane</a>
-        <a href="#ch05"><span className="num">05</span> Control Plane</a>
+        <a href="#ch02"><span className="rail-dot dot-ch02" aria-hidden="true" /><span className="num">02</span> Application</a>
+        <a href="#ch03"><span className="rail-dot dot-ch03" aria-hidden="true" /><span className="num">03</span> Transport</a>
+        <a href="#ch04"><span className="rail-dot dot-ch04" aria-hidden="true" /><span className="num">04</span> Data Plane</a>
+        <a href="#ch05"><span className="rail-dot dot-ch05" aria-hidden="true" /><span className="num">05</span> Control Plane</a>
         <span className="rail-sep" aria-hidden="true" />
-        <a href="#ch06" className="is-basic"><span className="num">06</span> Link</a>
-        <a href="#ch07" className="is-basic"><span className="num">07</span> Wireless</a>
-        <a href="#ch08" className="is-basic"><span className="num">08</span> Security</a>
+        <a href="#ch06" className="is-basic"><span className="rail-dot dot-ch06" aria-hidden="true" /><span className="num">06</span> Link</a>
+        <a href="#ch07" className="is-basic"><span className="rail-dot dot-ch07" aria-hidden="true" /><span className="num">07</span> Wireless</a>
+        <a href="#ch08" className="is-basic"><span className="rail-dot dot-ch08" aria-hidden="true" /><span className="num">08</span> Security</a>
         <span className="rail-sep" aria-hidden="true" />
         <a href="#matrix">Matrix</a>
         <a href="#formulas">Formulas</a>

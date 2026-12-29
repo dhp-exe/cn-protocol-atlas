@@ -18,6 +18,7 @@ export function Ch08Security({ onZoom }: Ch08Props) {
         <div className="ch-head-left">
           <span className="ch-num">08</span>
           <h2 id="h-ch08">Network Security</h2>
+          <span className="layer-depth-pill">Cross-Layer · Crypto &amp; Defense</span>
         </div>
         <span className="ch-index">AES vs RSA · Hash/HMAC · Signatures · CA · Nonce R · PGP · TLS 1.3 · IPsec · Firewalls/IDS</span>
       </div>

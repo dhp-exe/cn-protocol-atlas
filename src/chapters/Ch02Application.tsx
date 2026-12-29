@@ -124,6 +124,7 @@ export function Ch02Application({ onZoom }: Ch02Props) {
         <div className="ch-head-left">
           <span className="ch-num">02</span>
           <h2 id="h-ch02">Application Layer</h2>
+          <span className="layer-depth-pill">L5 · User Space</span>
         </div>
         <span className="ch-index">HTTP/1.1–3 · SMTP · IMAP · DNS · BitTorrent · DASH · CDN · Sockets</span>
       </div>

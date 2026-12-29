@@ -77,6 +77,7 @@ export function Ch03Transport({ onZoom }: Ch03Props) {
         <div className="ch-head-left">
           <span className="ch-num">03</span>
           <h2 id="h-ch03">Transport Layer</h2>
+          <span className="layer-depth-pill">L4 · OS Kernel End-to-End</span>
         </div>
         <span className="ch-index">Mux/Demux · UDP · rdt1–3 · GBN vs SR · TCP · Congestion Control · QUIC</span>
       </div>

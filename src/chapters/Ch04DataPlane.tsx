@@ -65,6 +65,7 @@ export function Ch04DataPlane({ onZoom }: Ch04Props) {
         <div className="ch-head-left">
           <span className="ch-num">04</span>
           <h2 id="h-ch04">Network Layer — Data Plane</h2>
+          <span className="layer-depth-pill">L3 · Hardware Forwarding (ns)</span>
         </div>
         <span className="ch-index">Router Internals · HOL Blocking · Scheduling · IPv4/IPv6 · Fragmentation · LPM · DHCP · NAT · OpenFlow</span>
       </div>

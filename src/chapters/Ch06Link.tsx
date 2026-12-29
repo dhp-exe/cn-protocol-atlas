@@ -27,6 +27,7 @@ export function Ch06Link({ onZoom }: Ch06Props) {
         <div className="ch-head-left">
           <span className="ch-num">06</span>
           <h2 id="h-ch06">The Link Layer &amp; LANs</h2>
+          <span className="layer-depth-pill">L2 · Frames &amp; MAC</span>
         </div>
         <span className="ch-index">CRC · ALOHA · CSMA/CD · MAC/ARP · Ethernet · Switches vs Routers · VLANs · MPLS</span>
       </div>
